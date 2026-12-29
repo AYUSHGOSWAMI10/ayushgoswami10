@@ -6,41 +6,77 @@
   <img src="./dark.svg" alt="Ayush Goswami, Full-Stack Developer" width="100%" />
 </picture>
 
-[LinkedIn](https://www.linkedin.com/in/ayush-goswami-072808371/) · [Email](mailto:ayushgoswami.10062006@gmail.com) · [Repositories](https://github.com/AYUSHGOSWAMI10?tab=repositories)
+<br />
+
+<a href="https://www.linkedin.com/in/ayush-goswami-072808371/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+<a href="mailto:ayushgoswami.10062006@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
-## About
+## About Me
 
-I'm a Computer Science undergraduate at **GLA University**, specializing in Full Stack Development with AI. I build web applications end to end (interfaces, REST APIs and databases) and add AI where it makes a product workflow better.
+I'm a third-year B.Tech CSE student at **GLA University, Mathura**, specializing in Full Stack Development with AI. I like taking an idea all the way to a working application: the interface, the APIs, the database, and AI where it actually helps.
+
+Right now I'm getting better at full-stack engineering, AI integration and automation by building projects.
 
 ## Tech Stack
 
-| Area | Technologies |
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,py,html,css,react,nodejs,express,postgres,mysql,mongodb,git,github,docker,postman,linux,npm,vscode&perline=9" alt="Java, JavaScript, Python, HTML, CSS, React, Node.js, Express, PostgreSQL, MySQL, MongoDB, Git, GitHub, Docker, Postman, Linux, npm, VS Code" />
+</p>
+
+| Area | What I work with |
 | :--- | :--- |
-| **Languages** | Java, JavaScript, Python, SQL |
-| **Frontend** | React, HTML, CSS |
-| **Backend** | Node.js, Express.js, REST APIs |
-| **Databases** | MongoDB, PostgreSQL, MySQL |
-| **AI** | LLM APIs, Gemini API, AI workflows |
-| **Tools** | Git, GitHub, Docker, Postman, Playwright, n8n |
+| **Backend** | REST APIs, server-side logic, API integration |
+| **Databases** | SQL, database design and operations |
+| **AI & Automation** | LLM APIs, Gemini API, AI agents, n8n, Playwright |
+| **Fundamentals** | Java, data structures and algorithms, debugging |
 
 ## Featured Projects
 
-| Project | Description | Built with |
-| :--- | :--- | :--- |
-| **AutoDev** | AI-assisted full-stack development platform *(repository not yet published)* | React, Node.js |
-| **Safe Route** | Route planning and safety platform | MongoDB, Express.js, React, Node.js |
-| **Digital Time Capsule** | Web application for preserving digital memories | JavaScript, Express.js, Gemini API |
-| **FRANK-AI** | Desktop automation assistant that simplifies desktop interactions | Python |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>AutoDev</h3>
+      <p>Full-stack development project with frontend, backend and AI capabilities.</p>
+      <p><code>React</code> <code>Node.js</code> <code>AI</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Safe Route</h3>
+      <p>Route planning and safety platform built on the MERN stack.</p>
+      <p><code>MongoDB</code> <code>Express.js</code> <code>React</code> <code>Node.js</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Digital Time Capsule</h3>
+      <p>Web application for preserving digital memories.</p>
+      <p><code>JavaScript</code> <code>Express.js</code> <code>Gemini API</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>FRANK-AI</h3>
+      <p>Desktop automation assistant that makes everyday desktop tasks simpler.</p>
+      <p><code>Python</code> <code>Automation</code></p>
+    </td>
+  </tr>
+</table>
 
 ## Education
 
-**B.Tech in Computer Science & Engineering** (Full Stack Development with AI)<br />
-GLA University · CGPA 8.9 / 10
+| Qualification | Institution | Score |
+| :--- | :--- | :--- |
+| B.Tech CSE (Full Stack with AI), 3rd year | GLA University, Mathura | CGPA 8.9 |
+| Class 12 | | 89% |
+| Class 10 | | 82.4% |
 
 ## GitHub Activity
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=AYUSHGOSWAMI10&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=AYUSHGOSWAMI10&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AYUSHGOSWAMI10&bg_color=0D1117&color=38BDF8&line=3B82F6&point=F8FAFC&area=true&hide_border=true" width="100%" alt="Contribution graph" />
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AYUSHGOSWAMI10/AYUSHGOSWAMI10/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/AYUSHGOSWAMI10/AYUSHGOSWAMI10/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
+  </picture>
 </div>
