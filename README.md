@@ -63,10 +63,13 @@ Right now I'm getting better at full-stack engineering, AI integration and autom
   </tr>
 </table>
 
-## LeetCode
+## Problem Solving
 
 <div align="center">
-  <a href="https://leetcode.com/u/ayushgoswami_10/"><img src="https://leetcard.jacoblin.cool/ayushgoswami_10?theme=dark&font=Inter" alt="LeetCode stats" /></a>
+  <a href="https://leetcode.com/u/ayushgoswami_10/"><img src="https://leetcard.jacoblin.cool/ayushgoswami_10?theme=dark&font=Inter&ext=contest" width="49%" alt="LeetCode problems solved and contest rating" /></a>
+  <a href="https://codeforces.com/profile/AYUSHGOSWAMI_10"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=AYUSHGOSWAMI_10&theme=github_dark" width="49%" alt="Codeforces stats" /></a>
+  <br />
+  <img src="https://leetcode-badge-showcase.vercel.app/api?username=ayushgoswami_10&theme=dark" width="70%" alt="LeetCode badges" />
 </div>
 
 ## GitHub Activity
