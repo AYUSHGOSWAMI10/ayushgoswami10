@@ -10,7 +10,8 @@
 
 <a href="https://www.linkedin.com/in/ayush-goswami-072808371/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
 <a href="mailto:ayushgoswami.10062006@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://leetcode.com/u/ayushgoswami10/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="https://leetcode.com/u/ayushgoswami_10/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="https://codeforces.com/profile/AYUSHGOSWAMI_10"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
 
 </div>
 
@@ -65,7 +66,7 @@ Right now I'm getting better at full-stack engineering, AI integration and autom
 ## LeetCode
 
 <div align="center">
-  <a href="https://leetcode.com/u/ayushgoswami10/"><img src="https://leetcard.jacoblin.cool/ayushgoswami10?theme=dark&font=Inter" alt="LeetCode stats" /></a>
+  <a href="https://leetcode.com/u/ayushgoswami_10/"><img src="https://leetcard.jacoblin.cool/ayushgoswami_10?theme=dark&font=Inter" alt="LeetCode stats" /></a>
 </div>
 
 ## GitHub Activity
